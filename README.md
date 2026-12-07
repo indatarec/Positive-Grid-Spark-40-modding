@@ -185,6 +185,8 @@ The harder the signal clips, the more frequently these shutdowns occur.
 
 Newer Spark models allow this protection behavior to be adjusted through the app using "Hi-Z Mode", but on the Spark 40 this modification must be done manually.
 
+The downside od this mod is that you will hear "POP" in speakers, whenever you will be turning off your amp.
+
 ### Older Spark 40 PCB
 
 To disable the `FAULTZ` signal on the older PCB revision, simply bridge points `T67` and `T68`.
